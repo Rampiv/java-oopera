@@ -1,5 +1,6 @@
 import components.people.Actor;
 import components.people.Director;
+import components.people.Person;
 import components.shows.Ballet;
 import components.shows.Opera;
 import components.shows.Show;
@@ -16,8 +17,8 @@ public class Theatre {
         Director director1 = new Director("Toma", "TomDada", Gender.FEMALE, 1);
         Director director2= new Director("Tom", "TomDad", Gender.MALE, 2);
 
-        String musicAuthor = "Lala Lash";
-        String choreographer = "Bababuisk Lashinski";
+        Person musicAuthor = new Person("Lala", "Lash", Gender.FEMALE);
+        Person choreographer = new Person("Bababuisk","Lashinski", Gender.MALE);
         String librettoText1 = "vot tak vot";
         String librettoText2 = "ne vot tak vot";
         String chorizeSize = "i dont know whaaa";

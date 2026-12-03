@@ -5,7 +5,7 @@ import enums.Gender;
 import java.util.Objects;
 
 public class Actor extends Person {
-    int height;
+    private int height;
 
     public Actor(String name, String surname, Gender gender, int height) {
         super(name, surname, gender);
